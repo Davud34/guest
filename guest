@@ -1,0 +1,79 @@
+# 1
+
+def hesabla(numbers):
+    cem = 0
+    musbet = 0
+
+    for n in numbers:
+        cem += n
+        if n > 0:
+            musbet += 1
+
+    orta = cem / len(numbers)
+    return cem, orta, musbet
+
+
+numbers = [18, 2, -5, 0, 10, -3]
+print(hesabla(numbers))
+
+
+# 2
+
+def tap_index(numbers, number):
+    if number in numbers:
+        return numbers.index(number)
+    else:
+        return -1
+
+
+numbers = [18, 2, -5, 0, 10, -3]
+number = int(input("Ədədi daxil edin: "))
+print(tap_index(numbers, number))
+
+
+# 3
+
+def ayir(numbers):
+    cut = []
+    tek = []
+
+    for n in numbers:
+        if n % 2 == 0:
+            cut.append(n)
+        else:
+            tek.append(n)
+
+    return cut, tek
+
+
+numbers = [18, 2, -5, 0, 10, -3, 55, 98, -23]
+print(ayir(numbers))
+
+
+# 4
+def sait_sayi(sentence):
+    saitler = "aeiouəöü ıAEIOUƏÖÜI"
+    say = 0
+
+    for herf in sentence:
+        if herf in saitler:
+            say += 1
+
+    return say
+
+
+sentence = "Salam dünya, burada pythonla kod yazırıq. Dərsdə 2 uşaq var."
+print(sait_sayi(sentence))
+
+
+# 5
+
+def polindrom(word):
+    if word == word[::-1]:
+        return True
+    else:
+        return False
+
+
+word = "level"
+print(polindrom(word))
